@@ -1,1 +1,17 @@
 
+name: Test FAST API Project
+on: push
+jobs:
+  test:
+   runs-on: ubuntu-slim
+   steps:
+     - name: Get Code
+       uses: actions/checkout@v7
+     - name: Install Python
+       uses: actions/setup-python@v7
+       with:
+         python-version: "3.13"
+     - name: Install dependencies
+       run: pip install -r requirements.txt
+     - name: Run tests
+       run: pytest -v
