@@ -11,7 +11,7 @@ USERS = {
 
 @app.get("/")
 def health_check():
-    return {"status": "ok"}
+    return {"status": "ok1"}
 
 
 @app.get("/users/{user_id}")
