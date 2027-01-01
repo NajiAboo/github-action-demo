@@ -1,6 +1,6 @@
 
 name: Test FAST API Project
-on: push
+on: [push,workflow_dispatch]
 jobs:
   test:
    runs-on: ubuntu-slim
